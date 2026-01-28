@@ -1,0 +1,20 @@
+targets:
+  $default:
+    builders:
+      freezed:
+        generate_for:
+          - lib/features/*/data/models/*.dart
+          - lib/core/models/*.dart
+      hive_generator:
+        generate_for:
+          - lib/features/*/data/models/*.dart
+          - lib/core/models/*.dart
+      riverpod_generator:
+        generate_for:
+          - lib/features/*/presentation/providers/*.dart
+          - lib/features/*/data/repositories/*.dart
+          - lib/core/providers/*.dart
+      json_serializable:
+        generate_for:
+          - lib/features/*/data/models/*.dart
+          - lib/core/models/*.dart
