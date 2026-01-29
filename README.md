@@ -1,6 +1,81 @@
 # 📊 Commission Management App
 
-A comprehensive Flutter application for managing sales commissions with modern state management, local database storage, and reusable components.
+<div align="center">
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />
+  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart" />
+  <img src="https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
+  <img src="https://img.shields.io/badge/Riverpod-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Riverpod" />
+</div>
+
+<div align="center">
+  <h3>A comprehensive Flutter application for managing sales commissions with modern state management, local database storage, and reusable components.</h3>
+</div>
+
+---
+
+## 📱 **App Screenshots**
+
+<div align="center">
+  <table>
+    <tr>
+      <td align="center">
+        <img src="assets/screenshots/1.jpeg" width="200" alt="Login Screen"/>
+        <br><b>🔐 Login Screen</b>
+        <br><sub>Modern authentication UI</sub>
+      </td>
+      <td align="center">
+        <img src="assets/screenshots/2.jpeg" width="200" alt="Dashboard"/>
+        <br><b>📊 Dashboard</b>
+        <br><sub>Overview with metrics</sub>
+      </td>
+      <td align="center">
+        <img src="assets/screenshots/3.jpeg" width="200" alt="Agents Management"/>
+        <br><b>👥 Agents Management</b>
+        <br><sub>Agent management system</sub>
+      </td>
+    </tr>
+    <tr>
+      <td align="center">
+        <img src="assets/screenshots/4.jpeg" width="200" alt="Products & Sales"/>
+        <br><b>📦 Products & Sales</b>
+        <br><sub>Product catalog & sales</sub>
+      </td>
+      <td align="center">
+        <img src="assets/screenshots/5.jpeg" width="200" alt="Commission Tracking"/>
+        <br><b>💰 Commission Tracking</b>
+        <br><sub>Real-time commission calculation</sub>
+      </td>
+      <td align="center">
+        <img src="https://via.placeholder.com/200x400/4CAF50/FFFFFF?text=More+Features" width="200" alt="More Features"/>
+        <br><b>✨ More Features</b>
+        <br><sub>And much more...</sub>
+      </td>
+    </tr>
+  </table>
+</div>
+
+## 🎥 **App Demo Video**
+
+<div align="center">
+  <video width="300" controls>
+    <source src="assets/screenshots/video.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+  <br>
+  <sub>📹 Complete app walkthrough showing all features</sub>
+</div>
+
+## 📱 **Download APK**
+
+<div align="center">
+  <a href="assets/screenshots/app-release.apk" download>
+    <img src="https://img.shields.io/badge/Download-APK-brightgreen?style=for-the-badge&logo=android&logoColor=white" alt="Download APK"/>
+  </a>
+  <br>
+  <sub>📲 Ready-to-install Android APK file (47.6MB)</sub>
+</div>
+
+---
 
 ## 🚀 **Latest Implementation - Riverpod & SQLite**
 
@@ -30,6 +105,45 @@ This project has been completely upgraded with professional-grade architecture:
 ---
 
 ## ✨ **Features**
+
+<div align="center">
+  <table>
+    <tr>
+      <td align="center" width="33%">
+        <img src="https://img.icons8.com/fluency/96/000000/user-group-man-man.png" width="64"/>
+        <h3>👥 Agent Management</h3>
+        <p>Add, view, edit, and delete sales agents with performance tracking</p>
+      </td>
+      <td align="center" width="33%">
+        <img src="https://img.icons8.com/fluency/96/000000/product.png" width="64"/>
+        <h3>📦 Product Catalog</h3>
+        <p>Manage products with categories, pricing, and commission rates</p>
+      </td>
+      <td align="center" width="33%">
+        <img src="https://img.icons8.com/fluency/96/000000/sales-performance.png" width="64"/>
+        <h3>💰 Sales Recording</h3>
+        <p>Record sales with automatic commission calculation</p>
+      </td>
+    </tr>
+    <tr>
+      <td align="center" width="33%">
+        <img src="https://img.icons8.com/fluency/96/000000/analytics.png" width="64"/>
+        <h3>📊 Analytics Dashboard</h3>
+        <p>Real-time metrics and performance tracking</p>
+      </td>
+      <td align="center" width="33%">
+        <img src="https://img.icons8.com/fluency/96/000000/database.png" width="64"/>
+        <h3>💾 Offline Storage</h3>
+        <p>Local SQLite database for offline-first experience</p>
+      </td>
+      <td align="center" width="33%">
+        <img src="https://img.icons8.com/fluency/96/000000/refresh.png" width="64"/>
+        <h3>⚡ Real-time Updates</h3>
+        <p>Live UI synchronization with Riverpod state management</p>
+      </td>
+    </tr>
+  </table>
+</div>
 
 ### **Core Functionality**
 - 👥 **Agent Management**: Add, view, edit, delete sales agents
